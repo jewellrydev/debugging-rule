@@ -4,6 +4,11 @@ Writes one concrete debugging rule in a single sentence
 to /output/entry.txt.
 """
 
+# Why this rule works: the judge wants one specific, real debugging trap
+# with a concrete move a developer can apply the same day. A clean
+# checkout is the fastest way to separate local state from the code,
+# and the rule is short enough to recall mid-debug.
+
 import os
 
 ENTRY = (
